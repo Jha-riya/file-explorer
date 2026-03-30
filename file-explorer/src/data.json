@@ -1,0 +1,53 @@
+[
+  { "id":"1","name": "public", "isFolder": true, "children": [{ "name": "index.html", "isFolder": false }] },
+  {
+    "id":"2",
+    "name": "src",
+    "isFolder": true,
+    "children": [
+      {
+        "id":"2a",
+        "name": "app",
+        "isFolder": true,
+        "children": [
+          
+          {
+            "id":"2b",
+            "name": "components",
+            "isFolder": true,
+            "children": [
+              {
+                "id":"2ba",
+                "name": "common",
+                "isFolder": true,
+                "children": [
+                  {
+                    "id":"2baa",
+                    "name": "model",
+                    "isFolder": true,
+                    "children": [{ "name": "user.model.ts", "isFolder": false }]
+                  },
+                  {
+                    "id":"2bab",
+                    "name": "service",
+                    "isFolder": true,
+                    "children": [{ "name": "user.service.ts", "isFolder": false }]
+                  },
+                  { "id":"2bac", "name": "library", "isFolder": true }
+                ]
+              }
+            ]
+          },
+          {"id":"2c", "name": "app.ts", "isFolder": false },
+          {"id":"2d", "name": "app.css", "isFolder": false },
+          { "id":"2e","name": "app.route.ts", "isFolder": false },
+          { "id":"2f","name": "app.html", "isFolder": false }
+        ]
+      },
+      {"id":"2a2", "name": "main.ts", "isFolder": false },
+      { "id":"2a3","name": "style.css", "isFolder": false }
+    ]
+  },
+  {"id":"3", "name": "vscode", "isFolder": true },
+  {"id":"4", "name": "package.json", "isFolder": false }
+]

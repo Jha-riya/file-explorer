@@ -1,0 +1,16 @@
+<div class="container">
+  <form [formGroup]="inputForm" (ngSubmit)="submitForm()" class="vertical-form">
+    <div class="field">
+      <input formControlName="name" placeholder="Enter File/Folder Name" />
+    </div>
+    <div class="field radio-group">
+      <input type="radio" id="folderOption" [value]="true" formControlName="isFolder" />
+      <label for="folderOption">Is Folder</label>
+
+      <input type="radio" id="fileOption" [value]="false" formControlName="isFolder" />
+      <label for="fileOption">Is File</label>
+    </div>
+
+    <button type="submit" class="button">Submit</button>
+  </form>
+</div>

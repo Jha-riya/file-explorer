@@ -1,0 +1,16 @@
+<div class="container">
+  @for (item of data; track item.id) {
+    <div class="title-container">
+      @if (item.isFolder) {
+        <div (click)="toggleItem(item.id)">{{ isItemExpanded(item.id) ? '-' : '+' }}</div>
+      }
+      <span>{{ item.name }}</span>
+      @if (item.isFolder) {
+        <button class="button" (click)="openPopUp(item.id)">+ New Item</button>
+      }
+    </div>
+    @if (isItemExpanded(item.id) && item.children) {
+      <app-list [data]="item.children"></app-list>
+    }
+  }
+</div>

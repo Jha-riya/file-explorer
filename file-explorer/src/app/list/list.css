@@ -1,0 +1,21 @@
+.container{
+    text-align: left;
+    padding-left:20px;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+.title-container{
+    display: flex;
+    flex-direction: row;
+}
+.button{
+    border-radius: 30px;
+    background-color: rgb(196, 249, 249);
+    color: rgb(60, 60, 192);
+    height: 20px;
+    width: 80px;
+    font-size: small;
+    margin-top: 4px;
+    margin-left: 8px;
+}
